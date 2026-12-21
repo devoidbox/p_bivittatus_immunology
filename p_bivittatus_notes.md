@@ -6,7 +6,6 @@
 12/21/2026: Identified the potential TLR transcripts in the p_biv genome.
 
 
-
 ## Part 1: Find the P. bivittatus* TLRs. 
 
 Human TLRs were used first, as TLRs are well conserved amongst vertebrates. Intracellular toll/interleukin-1 receptors must interact with downstream signaling adaptors, while extracellular domains have far more divergence. 
