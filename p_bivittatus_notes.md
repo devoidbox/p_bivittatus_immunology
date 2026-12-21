@@ -2,8 +2,8 @@
 
 ## Sign-in Information:
 
--12/20/2026: Blastn human TLRs to p_biv reference genome, found a file overwrite issue, fixed in the images.
--12/21/2026: Identified the potential TLR transcripts in the p_biv genome.
+- 12/20/2026: Blastn human TLRs to p_biv reference genome, found a file overwrite issue, fixed in the images.
+- 12/21/2026: Identified the potential TLR transcripts in the p_biv genome.
 
 
 ## Part 1: Find the P. bivittatus* TLRs. 
