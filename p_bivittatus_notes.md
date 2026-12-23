@@ -2,16 +2,17 @@
 
 ## Sign-in Information:
 
-- 12/20/2026: Blastn human TLRs to p_biv reference genome, found a file overwrite issue, fixed in the images.
-- 12/21/2026: Identified the potential TLR transcripts in the p_biv genome.
+12/20/2026: Blastn human TLRs to p_biv reference genome, found a file overwrite issue, fixed in the images.
+12/21/2026: Identified the potential TLR transcripts in the p_biv genome with mouse alignments.
+12/22/2026: Further deduction of TLR transcripts in the p_biv genome with Komodo dragon and Western terrestrial garter snake TLR transcripts. 
 
 
-## Part 1: Find the P. bivittatus* TLRs. 
+## Part 1: Find the *P. bivittatus* TLRs.
 
-Human TLRs were used first, as TLRs are well conserved amongst vertebrates. Intracellular toll/interleukin-1 receptors must interact with downstream signaling adaptors, while extracellular domains have far more divergence. 
+Human TLRs were used first, as TLRs are well conserved amongst vertebrates. Intracellular toll/interleukin-1 receptors must interact with downstream signaling adaptors, while extracellular domains have far more divergence.
 
 
-### Expectations: 
+### Expectations:
 
 | TLR            | Location in Humans  | Present in Study? |
 | -------------- | ------------------- | ----------------- |
@@ -27,7 +28,7 @@ Human TLRs were used first, as TLRs are well conserved amongst vertebrates. Intr
 | TLR10          | Extracellular       | Yes               |
 
 
-### Top Hit Results
+### Top Hit Results:
 
 | TLR            | Top Hit CTG Label   | Duplicate?        |
 | -------------- | ------------------- | ----------------- |
@@ -43,4 +44,4 @@ Human TLRs were used first, as TLRs are well conserved amongst vertebrates. Intr
 | TLR10          | 000970              | Yes               |
 
 
-Mouse (Mus musculus) TLRs were then used as a comparison, as only human and mice have abundant TLR transcripts on NCBI. Very few reptile/squamate TLRs exist on NCBI, but will be used for the final check with what is available for Blastn. 
+Mouse (*Mus musculus*) TLRs were then used as a comparison, as only human and mice have abundant TLR transcripts on NCBI. Very few reptile/squamate TLRs exist on NCBI, but will be used for the final check with what is available for Blastn.
